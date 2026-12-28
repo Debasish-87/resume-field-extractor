@@ -1,0 +1,5 @@
+Neha Gupta
+neha@example.com
+ML Engineer
+June 2021 - May 2024
+Skills: Python, PyTorch, TensorFlow, Machine Learning

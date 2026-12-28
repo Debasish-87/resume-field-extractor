@@ -1,0 +1,5 @@
+Arjun Patel
+arjun@example.com
+Software Developer
+2021 - 2024
+Skills: Java, Python, Git

@@ -1,0 +1,5 @@
+Aarav Mehta
+Email: aarav@example.com
+Software Engineer
+January 2021 - December 2024
+Skills: Python, Django, SQL, AWS

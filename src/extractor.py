@@ -1,12 +1,10 @@
 import re
 from typing import Optional
 from src.experience import calculate_experience
+from src.skills import extract_skills
+from datetime import date
 
 def extract_email(text: str) -> Optional[str]:
-    """
-    Extract the first valid email address from resume text.
-    Returns None if no email is found.
-    """
 
     pattern = r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b"
 
@@ -15,10 +13,6 @@ def extract_email(text: str) -> Optional[str]:
     return matches[0] if matches else None
 
 def extract_name(text: str) -> Optional[str]:
-    """
-    Basic heuristic: identify a likely name from the
-    first few non-empty lines of a resume.
-    """
 
     lines = [line.strip() for line in text.splitlines() if line.strip()]
 
@@ -42,15 +36,14 @@ def extract_name(text: str) -> Optional[str]:
 
     return None
 
-def extract_resume(text: str) -> dict:
-    """
-    Extract available resume fields.
-    """
+def extract_resume(text: str, as_of: Optional[date] = None) -> dict:
     return {
         "name": extract_name(text),
         "email": extract_email(text),
-        "total_years_experience": calculate_experience(text),
-        "skills": []
+        "total_years_experience": calculate_experience(
+            text, as_of=as_of
+        ),
+        "skills": extract_skills(text)
     }
 
 if __name__ == "__main__":

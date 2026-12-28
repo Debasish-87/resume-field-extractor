@@ -1,0 +1,5 @@
+Meera Nair
+meera@example.com
+Database Engineer
+May 2019 - April 2022
+Skills: SQL, MySQL, PostgreSQL, Redis, MongoDB

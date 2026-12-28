@@ -1,0 +1,49 @@
+{
+    "evaluation_date": "2026-12-28",
+    "total_resumes": 20,
+    "field_accuracy_percent": {
+        "name": 100.0,
+        "email": 100.0,
+        "total_years_experience": 95.0,
+        "skills": 95.0
+    },
+    "skills_metrics": {
+        "precision": 100.0,
+        "recall": 98.72,
+        "f1_score": 99.35,
+        "true_positives": 77,
+        "false_positives": 0,
+        "false_negatives": 1
+    },
+    "worst_5_failures": [
+        {
+            "resume": "resume_11.txt",
+            "wrong_field_count": 1,
+            "errors": [
+                {
+                    "field": "total_years_experience",
+                    "expected": 3.0,
+                    "actual": 0.0
+                }
+            ]
+        },
+        {
+            "resume": "resume_13.txt",
+            "wrong_field_count": 1,
+            "errors": [
+                {
+                    "field": "skills",
+                    "expected": [
+                        "Go",
+                        "Rust",
+                        "Docker"
+                    ],
+                    "actual": [
+                        "Rust",
+                        "Docker"
+                    ]
+                }
+            ]
+        }
+    ]
+}

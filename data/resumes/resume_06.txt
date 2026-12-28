@@ -1,0 +1,5 @@
+Ananya Das
+ananya@example.com
+Frontend Developer
+July 2022 - December 2024
+Skills: JavaScript, TypeScript, React, HTML, CSS

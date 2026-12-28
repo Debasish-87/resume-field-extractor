@@ -1,0 +1,5 @@
+Tara Sen
+tara@example.com
+NLP Engineer
+September 2020 - August 2024
+Skills: Python, NLP, LLM, Hugging Face, Transformers

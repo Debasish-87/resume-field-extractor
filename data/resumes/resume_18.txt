@@ -1,0 +1,5 @@
+Pooja Reddy
+pooja@example.com
+Full Stack Developer
+March 2022 - February 2025
+Skills: React, Node.js, JavaScript, Django

@@ -1,0 +1,5 @@
+Sana Khan
+sana@example.com
+Fresher
+Recent graduate
+Skills: Python, SQL, Git

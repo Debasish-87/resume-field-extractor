@@ -1,0 +1,5 @@
+Kabir Singh
+kabir@example.com
+DevOps Engineer
+01/2022 - 12/2025
+Skills: Linux, Docker, Kubernetes, AWS, Terraform

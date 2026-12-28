@@ -1,0 +1,5 @@
+Manav Joshi
+manav@example.com
+Java Developer
+December 2023 - January 2021
+Skills: Java, Spring, SQL

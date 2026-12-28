@@ -1,0 +1,5 @@
+Simran Kaur
+simran@example.com
+MLOps Engineer
+January 2021 - December 2024
+Skills: Python, ML, MLOps, Docker, Kubernetes, AWS

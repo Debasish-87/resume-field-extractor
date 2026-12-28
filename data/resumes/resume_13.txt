@@ -1,0 +1,4 @@
+Dev Malhotra
+Software Engineer
+January 2020 - December 2022
+Skills: Go, Rust, Docker

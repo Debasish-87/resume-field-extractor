@@ -1,0 +1,5 @@
+Rohan Verma
+rohan@example.com
+Data Engineer
+March 2020 - February 2023
+Skills: Python, SQL, Apache Spark, Airflow

@@ -1,0 +1,5 @@
+Ishita Roy
+ishita@example.com
+Python Developer
+February 2023 - January 2025
+Skills: Python, Flask, FastAPI, PostgreSQL

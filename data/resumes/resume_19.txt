@@ -1,0 +1,5 @@
+Karan Shah
+karan@example.com
+Systems Engineer
+November 2018 - October 2020
+Skills: C++, C#, Linux, Git

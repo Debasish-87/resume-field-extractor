@@ -1,0 +1,5 @@
+Rahul Bose
+rahul.bose@example.com
+Platform Engineer
+August 2022 - Present
+Skills: Kubernetes, k8s, Docker, Terraform

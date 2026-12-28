@@ -1,0 +1,5 @@
+Priya Sharma
+priya@example.com
+Backend Developer
+Jan 2022 - Present
+Skills: Java, Spring, PostgreSQL, Docker

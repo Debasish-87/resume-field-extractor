@@ -1,0 +1,5 @@
+Aditya Kumar
+aditya@example.com
+AI Engineer
+April 2021 - March 2025
+Skills: Python, CUDA, Triton, PyTorch, vLLM
