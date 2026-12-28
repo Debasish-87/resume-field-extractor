@@ -60,7 +60,7 @@ resume-field-extractor/
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/resume-field-extractor.git
+git clone https://github.com/Debasish-87/resume-field-extractor.git
 cd resume-field-extractor
 ```
 
