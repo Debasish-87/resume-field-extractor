@@ -47,20 +47,21 @@ def extract_resume(text: str, as_of: Optional[date] = None) -> dict:
     }
 
 if __name__ == "__main__":
-    sample_resume = """
-    Rahul Sharma
-    Email: rahul@gmail.com
-
-    Software Engineer
-    ABC Technologies
-
-    January 2021 - December 2024
-
-    Skills: Python, Django, SQL, AWS
-    """
-
-    result = extract_resume(sample_resume)
-
     import json
-    print(json.dumps(result, indent=4))
+    import sys
+    from pathlib import Path
 
+    if len(sys.argv) > 1:
+        resume_path = Path(sys.argv[1])
+    else:
+        resume_path = Path("data/resumes/sample.txt")
+
+    if not resume_path.exists():
+        print(f"Error: File not found: {resume_path}")
+        sys.exit(1)
+
+    resume_text = resume_path.read_text(encoding="utf-8")
+
+    result = extract_resume(resume_text)
+
+    print(json.dumps(result, indent=4))
