@@ -1,0 +1,11 @@
+Rahul Sharma
+Email: rahul@gmail.com
+
+Professional Experience
+
+Software Engineer
+ABC Technologies
+January 2021 - December 2024
+
+Skills:
+Python, Django, SQL, AWS, Docker
